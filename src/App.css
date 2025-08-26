@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1.5s ease-in-out forwards;
+}
+
+.animate-slideInUp {
+  animation: slideInUp 1s ease-in-out forwards;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 1s ease forwards;
+  opacity: 0;
+}
+
+.light {
+  --background: white;
+  --cardbackground: rgba(197, 197, 197, 0.438);
+  --textColor: black;
+  --secondColor: black;
+}
+.dark {
+  --background: #0a0119;
+  --cardbackground: rgba(197, 197, 197, 0.089);
+  --textColor: white;
+  --secondColor: #adadae;
+}
+
+.bg-img {
+  background-image: url("public/images/bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: white;
+    --textColor: black;
+  }
+}
